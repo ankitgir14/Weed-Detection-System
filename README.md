@@ -1,1 +1,0 @@
-# Weed-Detection-System
